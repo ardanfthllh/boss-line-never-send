@@ -38,6 +38,11 @@ function validate(text: string): string[] {
   if (/[\r\n]/.test(text)) {
     problems.push("entry must be a single line");
   }
+  // Tabs and double spaces would break the one-line rendering
+  // the judges read, so flag them before anything is written.
+  if (/\t| {2}/.test(text)) {
+    problems.push("entry must use single spaces only");
+  }
   return problems;
 }
 
