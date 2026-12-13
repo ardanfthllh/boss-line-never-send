@@ -44,3 +44,7 @@ cat /tmp/boss-line/entry.txt
 `main.ts` validates the entry first (single line, 1–200 characters, not
 only white space) and refuses to write anything the gate would reject.
 Standard library only, no network access.
+
+Gate check: the entry is 152 characters (154 bytes) on one line, inside
+the kit's 1–200 character limit for `/output/entry.txt`. No strategy
+note is required for this bounty.
